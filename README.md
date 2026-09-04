@@ -17,8 +17,7 @@
 ```ts
 const artaro = {
   role:       "Software Engineer",
-  stack:      ["React", "TypeScript", "Go", "MUI", "Figma"],
-  focus:      ["Component Architecture", "Design Systems", "Backend APIs"],
+  stack:      ["HTML/CSS/JS" ,"React", "TypeScript", "Go"],
   currently:  "Open to new opportunities",
   location:   "Thailand 🇹🇭",
 };
